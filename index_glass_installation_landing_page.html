@@ -1,0 +1,1140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Professional residential and commercial glass installation services for windows, storefronts, shower enclosures, mirrors, glass doors, and emergency glass repair." />
+  <meta name="keywords" content="glass installation, glass repair, window glass replacement, storefront glass, shower doors, commercial glass, residential glass" />
+  <title>ClearEdge Glass Co. | Residential & Commercial Glass Installation</title>
+
+  <style>
+    :root {
+      /*
+        BRAND GUIDE — ClearEdge Glass Co.
+        ------------------------------------------------------------
+        Brand position: Clean, precise, dependable glass installation for homes and businesses.
+        Brand personality: Professional, calm, transparent, detail-oriented, safety-first.
+        Visual direction: Crisp architectural lines, bright glass-inspired neutrals, deep navy trust color, cool aqua accents.
+        Voice: Clear, confident, helpful, never pushy. Lead with safety, quality, and fast response.
+
+        Logo direction:
+        - Wordmark: "ClearEdge" in a modern sans-serif with a subtle glass-panel icon.
+        - Icon concept: Layered transparent panes forming a beveled edge or sparkle.
+        - Use cases: Website header, truck decals, yard signs, uniforms, invoices, estimate forms.
+
+        Color palette:
+        - Deep Navy: #0B1F33 — primary trust color
+        - Glass Blue: #DDF7FF — soft background accent
+        - Aqua Edge: #21B6C7 — CTA/accent
+        - Ice White: #F8FCFD — page background
+        - Slate: #425466 — body copy
+        - Charcoal: #17212B — headlines
+        - Safety Amber: #F5A524 — emergency/service badge accent
+
+        Typography:
+        - Headings: Inter, system sans-serif fallback
+        - Body: Inter, system sans-serif fallback
+        - Style: Bold headings, generous line-height, short scannable paragraphs.
+
+        UI style:
+        - Rounded cards, subtle glassmorphism, thin borders, light shadows.
+        - CTAs repeated after major sections.
+        - Mobile-first layout with sticky mobile call button.
+      */
+      --navy: #0B1F33;
+      --charcoal: #17212B;
+      --slate: #425466;
+      --muted: #657789;
+      --glass-blue: #DDF7FF;
+      --aqua: #21B6C7;
+      --aqua-dark: #128C99;
+      --ice: #F8FCFD;
+      --white: #FFFFFF;
+      --amber: #F5A524;
+      --line: rgba(11, 31, 51, 0.12);
+      --shadow: 0 22px 60px rgba(11, 31, 51, 0.12);
+      --radius-lg: 28px;
+      --radius-md: 18px;
+      --radius-sm: 12px;
+      --max-width: 1160px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--slate);
+      background: var(--ice);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: min(100% - 40px, var(--max-width));
+      margin: 0 auto;
+    }
+
+    .topbar {
+      background: var(--navy);
+      color: rgba(255, 255, 255, 0.88);
+      font-size: 0.92rem;
+    }
+
+    .topbar-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding: 10px 0;
+      flex-wrap: wrap;
+    }
+
+    .topbar strong {
+      color: var(--white);
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(248, 252, 253, 0.86);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 0;
+      gap: 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--navy);
+      font-weight: 850;
+      letter-spacing: -0.03em;
+      font-size: 1.18rem;
+    }
+
+    .brand-mark {
+      width: 42px;
+      height: 42px;
+      border-radius: 14px;
+      background:
+        linear-gradient(135deg, rgba(33, 182, 199, 0.22), rgba(255, 255, 255, 0.85)),
+        linear-gradient(135deg, var(--navy), var(--aqua));
+      border: 1px solid rgba(255, 255, 255, 0.9);
+      box-shadow: 0 10px 24px rgba(33, 182, 199, 0.24);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .brand-mark::before,
+    .brand-mark::after {
+      content: "";
+      position: absolute;
+      inset: 9px 13px 9px 9px;
+      border: 2px solid rgba(255, 255, 255, 0.75);
+      border-radius: 8px;
+      transform: skew(-9deg);
+    }
+
+    .brand-mark::after {
+      inset: 13px 8px 7px 15px;
+      border-color: rgba(255, 255, 255, 0.45);
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 24px;
+      padding: 0;
+      margin: 0;
+      align-items: center;
+      color: var(--charcoal);
+      font-weight: 650;
+      font-size: 0.95rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      border: 0;
+      border-radius: 999px;
+      padding: 13px 20px;
+      font-weight: 800;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-primary {
+      background: var(--aqua);
+      color: var(--navy);
+      box-shadow: 0 14px 28px rgba(33, 182, 199, 0.28);
+    }
+
+    .btn-primary:hover {
+      background: #38c7d7;
+    }
+
+    .btn-secondary {
+      background: var(--navy);
+      color: var(--white);
+      box-shadow: 0 14px 28px rgba(11, 31, 51, 0.22);
+    }
+
+    .btn-outline {
+      border: 1px solid rgba(11, 31, 51, 0.18);
+      color: var(--navy);
+      background: rgba(255, 255, 255, 0.68);
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 86px 0 62px;
+      background:
+        radial-gradient(circle at 75% 8%, rgba(33, 182, 199, 0.18), transparent 34%),
+        linear-gradient(135deg, #F8FCFD 0%, #EAF9FC 52%, #FFFFFF 100%);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 44px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--navy);
+      background: rgba(33, 182, 199, 0.12);
+      border: 1px solid rgba(33, 182, 199, 0.28);
+      padding: 8px 12px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.83rem;
+      margin-bottom: 18px;
+    }
+
+    .eyebrow span {
+      width: 8px;
+      height: 8px;
+      background: var(--aqua);
+      border-radius: 50%;
+      box-shadow: 0 0 0 5px rgba(33, 182, 199, 0.15);
+    }
+
+    h1, h2, h3 {
+      color: var(--charcoal);
+      line-height: 1.05;
+      margin: 0;
+      letter-spacing: -0.055em;
+    }
+
+    h1 {
+      font-size: clamp(2.65rem, 7vw, 5.8rem);
+      max-width: 760px;
+    }
+
+    h1 em {
+      color: var(--aqua-dark);
+      font-style: normal;
+    }
+
+    .hero-copy {
+      font-size: 1.15rem;
+      max-width: 660px;
+      margin: 22px 0 28px;
+      color: var(--slate);
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .hero-proof {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 34px;
+      max-width: 660px;
+    }
+
+    .proof-card {
+      background: rgba(255, 255, 255, 0.75);
+      border: 1px solid rgba(11, 31, 51, 0.1);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      box-shadow: 0 12px 34px rgba(11, 31, 51, 0.07);
+    }
+
+    .proof-card strong {
+      display: block;
+      color: var(--navy);
+      font-size: 1.3rem;
+      letter-spacing: -0.03em;
+    }
+
+    .proof-card span {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .quote-card {
+      background: rgba(255, 255, 255, 0.82);
+      border: 1px solid rgba(255, 255, 255, 0.9);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(12px);
+      position: relative;
+    }
+
+    .quote-card::before {
+      content: "";
+      position: absolute;
+      inset: 18px;
+      border: 1px solid rgba(33, 182, 199, 0.18);
+      border-radius: 22px;
+      pointer-events: none;
+    }
+
+    .quote-card h2 {
+      font-size: 1.7rem;
+      margin-bottom: 8px;
+    }
+
+    .quote-card p {
+      margin: 0 0 18px;
+      color: var(--muted);
+    }
+
+    form {
+      display: grid;
+      gap: 12px;
+      position: relative;
+      z-index: 1;
+    }
+
+    label {
+      font-weight: 800;
+      color: var(--navy);
+      font-size: 0.88rem;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      border: 1px solid rgba(11, 31, 51, 0.14);
+      border-radius: 14px;
+      padding: 13px 14px;
+      font: inherit;
+      color: var(--charcoal);
+      background: rgba(255, 255, 255, 0.92);
+      outline: none;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      border-color: var(--aqua);
+      box-shadow: 0 0 0 4px rgba(33, 182, 199, 0.14);
+    }
+
+    textarea {
+      min-height: 92px;
+      resize: vertical;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .privacy-note {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-top: 2px !important;
+    }
+
+    section {
+      padding: 78px 0;
+    }
+
+    .section-heading {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: 28px;
+      margin-bottom: 30px;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(2rem, 4vw, 3.4rem);
+      max-width: 720px;
+    }
+
+    .section-heading p {
+      margin: 0;
+      max-width: 420px;
+      color: var(--muted);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .service-card, .step-card, .testimonial, .brand-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: 0 14px 40px rgba(11, 31, 51, 0.06);
+    }
+
+    .icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 16px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, var(--glass-blue), rgba(33, 182, 199, 0.2));
+      color: var(--navy);
+      font-weight: 900;
+      margin-bottom: 18px;
+    }
+
+    .service-card h3,
+    .step-card h3,
+    .testimonial h3,
+    .brand-card h3 {
+      font-size: 1.24rem;
+      margin-bottom: 10px;
+      letter-spacing: -0.03em;
+    }
+
+    .service-card p,
+    .step-card p,
+    .testimonial p,
+    .brand-card p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .split {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 34px;
+      align-items: center;
+    }
+
+    .image-panel {
+      min-height: 520px;
+      border-radius: 34px;
+      overflow: hidden;
+      position: relative;
+      background:
+        linear-gradient(135deg, rgba(11, 31, 51, 0.78), rgba(33, 182, 199, 0.28)),
+        url("https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=80") center/cover;
+      box-shadow: var(--shadow);
+    }
+
+    .image-badge {
+      position: absolute;
+      left: 24px;
+      right: 24px;
+      bottom: 24px;
+      background: rgba(255, 255, 255, 0.88);
+      border: 1px solid rgba(255, 255, 255, 0.94);
+      border-radius: 24px;
+      padding: 20px;
+      backdrop-filter: blur(12px);
+      color: var(--navy);
+    }
+
+    .image-badge strong {
+      display: block;
+      font-size: 1.22rem;
+      margin-bottom: 4px;
+    }
+
+    .feature-list {
+      display: grid;
+      gap: 14px;
+      margin: 24px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .feature-list li {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      color: var(--slate);
+      background: rgba(255, 255, 255, 0.7);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 14px;
+    }
+
+    .check {
+      flex: 0 0 auto;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--aqua);
+      color: var(--navy);
+      display: grid;
+      place-items: center;
+      font-weight: 950;
+      font-size: 0.85rem;
+    }
+
+    .process {
+      background: var(--navy);
+      color: rgba(255, 255, 255, 0.78);
+    }
+
+    .process h2,
+    .process h3 {
+      color: var(--white);
+    }
+
+    .process .section-heading p,
+    .process .step-card p {
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .step-card {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: rgba(255, 255, 255, 0.12);
+      box-shadow: none;
+    }
+
+    .step-num {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: var(--aqua);
+      color: var(--navy);
+      font-weight: 950;
+      margin-bottom: 18px;
+    }
+
+    .trust-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-top: 28px;
+    }
+
+    .trust-pill {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 999px;
+      padding: 13px 16px;
+      text-align: center;
+      color: var(--white);
+      font-weight: 800;
+    }
+
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .stars {
+      color: #E59F00;
+      letter-spacing: 0.08em;
+      margin-bottom: 14px;
+      font-weight: 900;
+    }
+
+    .testimonial .name {
+      margin-top: 18px;
+      color: var(--navy);
+      font-weight: 900;
+    }
+
+    .cta-band {
+      padding: 54px 0;
+      background: linear-gradient(135deg, var(--aqua), #8CE8F1);
+      color: var(--navy);
+    }
+
+    .cta-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .cta-inner h2 {
+      font-size: clamp(2rem, 4vw, 3.4rem);
+      color: var(--navy);
+    }
+
+    .cta-inner p {
+      margin: 10px 0 0;
+      max-width: 620px;
+      color: rgba(11, 31, 51, 0.76);
+      font-weight: 650;
+    }
+
+    .faq-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 24px;
+    }
+
+    details {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 18px 20px;
+      margin-bottom: 12px;
+      box-shadow: 0 10px 26px rgba(11, 31, 51, 0.05);
+    }
+
+    summary {
+      cursor: pointer;
+      color: var(--navy);
+      font-weight: 850;
+    }
+
+    details p {
+      margin: 12px 0 0;
+      color: var(--muted);
+    }
+
+    .brand-guide {
+      background: #FFFFFF;
+    }
+
+    .brand-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .color-swatches {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    .swatch {
+      min-height: 76px;
+      border-radius: 16px;
+      padding: 10px;
+      display: flex;
+      align-items: end;
+      color: var(--white);
+      font-size: 0.76rem;
+      font-weight: 850;
+    }
+
+    .swatch.light {
+      color: var(--navy);
+      border: 1px solid var(--line);
+    }
+
+    footer {
+      background: var(--navy);
+      color: rgba(255, 255, 255, 0.78);
+      padding: 46px 0 92px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr 0.8fr;
+      gap: 26px;
+    }
+
+    footer h3 {
+      color: var(--white);
+      font-size: 1rem;
+      margin-bottom: 12px;
+      letter-spacing: 0;
+    }
+
+    footer ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 8px;
+    }
+
+    .mobile-call {
+      display: none;
+      position: fixed;
+      left: 14px;
+      right: 14px;
+      bottom: 14px;
+      z-index: 40;
+      background: var(--aqua);
+      color: var(--navy);
+      padding: 15px 18px;
+      border-radius: 999px;
+      text-align: center;
+      font-weight: 950;
+      box-shadow: 0 18px 40px rgba(11, 31, 51, 0.24);
+    }
+
+    @media (max-width: 980px) {
+      nav ul {
+        display: none;
+      }
+
+      .hero-grid,
+      .split,
+      .faq-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding-top: 58px;
+      }
+
+      .services-grid,
+      .steps-grid,
+      .testimonials-grid,
+      .brand-grid,
+      .trust-row {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .section-heading,
+      .cta-inner {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .container {
+        width: min(100% - 28px, var(--max-width));
+      }
+
+      .topbar-inner {
+        justify-content: center;
+        text-align: center;
+      }
+
+      .hero-actions .btn,
+      .quote-card .btn,
+      .cta-inner .btn {
+        width: 100%;
+      }
+
+      .hero-proof,
+      .services-grid,
+      .steps-grid,
+      .testimonials-grid,
+      .brand-grid,
+      .trust-row,
+      .footer-grid,
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 58px 0;
+      }
+
+      .quote-card {
+        padding: 22px;
+      }
+
+      .image-panel {
+        min-height: 380px;
+      }
+
+      .mobile-call {
+        display: block;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div><strong>Same-day estimates available</strong> for urgent glass repair and replacement.</div>
+      <div>Serving residential & commercial properties across the metro area</div>
+    </div>
+  </div>
+
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="ClearEdge Glass Co. home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>ClearEdge Glass Co.</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#why-us">Why Us</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#brand-guide">Brand Guide</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-secondary" href="tel:+15551234567">Call (555) 123-4567</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow"><span></span> Licensed, insured & safety-focused glass specialists</div>
+          <h1 id="hero-title">Glass installation that looks sharp, seals right, and lasts.</h1>
+          <p class="hero-copy">
+            ClearEdge Glass Co. installs and replaces residential and commercial glass with precise measurements, clean workmanship, and responsive service from quote to final walkthrough.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#quote">Get a Free Estimate</a>
+            <a class="btn btn-outline" href="tel:+15551234567">Call Now</a>
+          </div>
+          <div class="hero-proof" aria-label="Company highlights">
+            <div class="proof-card"><strong>24/7</strong><span>Emergency board-up & glass response</span></div>
+            <div class="proof-card"><strong>10 yr</strong><span>Workmanship warranty available</span></div>
+            <div class="proof-card"><strong>4.9★</strong><span>Average customer rating</span></div>
+          </div>
+        </div>
+
+        <aside class="quote-card" id="quote" aria-labelledby="quote-title">
+          <h2 id="quote-title">Request a Glass Estimate</h2>
+          <p>Tell us what you need. We will confirm details, schedule measurement, and provide a clear quote.</p>
+          <form action="#" method="post">
+            <div class="form-row">
+              <div>
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" placeholder="Your name" required />
+              </div>
+              <div>
+                <label for="phone">Phone</label>
+                <input id="phone" name="phone" type="tel" placeholder="(555) 123-4567" required />
+              </div>
+            </div>
+            <div>
+              <label for="service">Service Needed</label>
+              <select id="service" name="service" required>
+                <option value="">Select a service</option>
+                <option>Window glass replacement</option>
+                <option>Storefront glass</option>
+                <option>Shower enclosure</option>
+                <option>Mirror installation</option>
+                <option>Glass door repair</option>
+                <option>Emergency glass repair</option>
+                <option>Custom glass project</option>
+              </select>
+            </div>
+            <div>
+              <label for="details">Project Details</label>
+              <textarea id="details" name="details" placeholder="Tell us about the glass, size, location, urgency, or photos you can provide."></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit">Send Estimate Request</button>
+            <p class="privacy-note">No spam. We only use your information to respond to your request.</p>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Glass services for homes, storefronts, offices, and custom builds.</h2>
+          <p>Built for high-intent customers who need a fast answer, a fair quote, and confidence that the installation will be done right.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="icon">01</div>
+            <h3>Residential Window Glass</h3>
+            <p>Replace cracked, fogged, chipped, or inefficient glass panes while preserving your home’s comfort and curb appeal.</p>
+          </article>
+          <article class="service-card">
+            <div class="icon">02</div>
+            <h3>Storefront & Commercial Glass</h3>
+            <p>Professional glass installation and replacement for storefronts, offices, tenant improvements, and business entrances.</p>
+          </article>
+          <article class="service-card">
+            <div class="icon">03</div>
+            <h3>Shower Doors & Enclosures</h3>
+            <p>Frameless and framed glass shower solutions measured for a watertight fit and a polished, modern finish.</p>
+          </article>
+          <article class="service-card">
+            <div class="icon">04</div>
+            <h3>Mirrors & Interior Glass</h3>
+            <p>Custom mirrors, glass shelves, tabletops, partitions, cabinet glass, and specialty interior glass pieces.</p>
+          </article>
+          <article class="service-card">
+            <div class="icon">05</div>
+            <h3>Glass Doors & Patio Doors</h3>
+            <p>Repair, replace, and upgrade glass doors for safer access, better seals, smoother operation, and cleaner views.</p>
+          </article>
+          <article class="service-card">
+            <div class="icon">06</div>
+            <h3>Emergency Glass Repair</h3>
+            <p>Urgent board-up, measurement, replacement coordination, and glass repair support for broken windows and doors.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="why-us">
+      <div class="container split">
+        <div class="image-panel" role="img" aria-label="Modern home with large glass windows">
+          <div class="image-badge">
+            <strong>Precision matters.</strong>
+            <span>Glass must be measured, handled, sealed, and finished by professionals who respect the details.</span>
+          </div>
+        </div>
+        <div>
+          <div class="eyebrow"><span></span> Why property owners choose ClearEdge</div>
+          <h2>Clear quotes. Clean installs. Safer glass solutions.</h2>
+          <p class="hero-copy">
+            The best glass companies do more than swap panes. They protect the property, communicate clearly, recommend the right glass for the job, and leave the space cleaner than they found it.
+          </p>
+          <ul class="feature-list">
+            <li><span class="check">✓</span><span><strong>Accurate measurement:</strong> We verify dimensions, hardware, thickness, and edge conditions before ordering.</span></li>
+            <li><span class="check">✓</span><span><strong>Project-specific glass:</strong> Tempered, laminated, insulated, low-e, decorative, and custom options when appropriate.</span></li>
+            <li><span class="check">✓</span><span><strong>Professional jobsite care:</strong> Protective coverings, careful removal, safe disposal, and final cleanup.</span></li>
+            <li><span class="check">✓</span><span><strong>Transparent communication:</strong> Clear timeline, quote, warranty options, and install expectations before work begins.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="process" id="process">
+      <div class="container">
+        <div class="section-heading">
+          <h2>A simple process from broken glass to finished install.</h2>
+          <p>Every step is designed to reduce stress, prevent surprises, and get your property secure and looking right again.</p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <div class="step-num">1</div>
+            <h3>Request</h3>
+            <p>Call or send the form with service type, location, timing, and basic project details.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-num">2</div>
+            <h3>Measure</h3>
+            <p>We inspect the opening, glass type, frame condition, hardware, safety needs, and access.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-num">3</div>
+            <h3>Quote</h3>
+            <p>You receive a clear estimate with scope, materials, timeline, and any recommended upgrades.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-num">4</div>
+            <h3>Install</h3>
+            <p>Our team removes old glass, installs the new piece, seals it properly, and cleans the area.</p>
+          </article>
+        </div>
+
+        <div class="trust-row" aria-label="Trust signals">
+          <div class="trust-pill">Licensed & Insured</div>
+          <div class="trust-pill">Workmanship Warranty</div>
+          <div class="trust-pill">Emergency Response</div>
+          <div class="trust-pill">Residential + Commercial</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Built on the trust signals customers look for before calling.</h2>
+          <p>Use real customer reviews here once available. These placeholders show the recommended structure.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial">
+            <div class="stars">★★★★★</div>
+            <h3>“Fast, professional, and spotless.”</h3>
+            <p>They measured our fogged window glass, explained the options, and completed the install without leaving a mess.</p>
+            <div class="name">Residential Customer</div>
+          </article>
+          <article class="testimonial">
+            <div class="stars">★★★★★</div>
+            <h3>“Our storefront looks brand new.”</h3>
+            <p>Clear quote, good communication, and the crew worked around our business hours so we could stay open.</p>
+            <div class="name">Commercial Customer</div>
+          </article>
+          <article class="testimonial">
+            <div class="stars">★★★★★</div>
+            <h3>“They handled an emergency calmly.”</h3>
+            <p>After a broken door panel, they secured the property quickly and coordinated replacement glass right away.</p>
+            <div class="name">Property Manager</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="container cta-inner">
+        <div>
+          <h2 id="cta-title">Need glass installed or replaced?</h2>
+          <p>Get a clear estimate from a professional glass team that values safety, clean workmanship, and responsive service.</p>
+        </div>
+        <a class="btn btn-secondary" href="#quote">Start Your Estimate</a>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="container faq-grid">
+        <div>
+          <div class="eyebrow"><span></span> Common questions</div>
+          <h2>Answers before you book.</h2>
+          <p class="hero-copy">Strong local-service pages answer practical questions directly, especially around timing, estimates, safety, and service coverage.</p>
+        </div>
+        <div>
+          <details>
+            <summary>How fast can you replace broken glass?</summary>
+            <p>Emergency board-up may be available the same day. Final replacement timing depends on glass type, size, fabrication, and availability.</p>
+          </details>
+          <details>
+            <summary>Do you work with both homes and businesses?</summary>
+            <p>Yes. The service mix covers residential windows, shower doors, mirrors, glass doors, storefront glass, office glass, and commercial repairs.</p>
+          </details>
+          <details>
+            <summary>Can you match my existing glass?</summary>
+            <p>In many cases, yes. We evaluate thickness, tint, insulation, safety requirements, texture, and frame condition before ordering.</p>
+          </details>
+          <details>
+            <summary>Do you provide free estimates?</summary>
+            <p>Yes. Basic estimates are free, and projects requiring precise fabrication may need an on-site measurement before the final quote.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="brand-guide" id="brand-guide">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Embedded Brand Guide for ClearEdge Glass Co.</h2>
+          <p>This brand system is included directly in the homepage so the business has a clear creative foundation from day one.</p>
+        </div>
+
+        <div class="brand-grid">
+          <article class="brand-card">
+            <h3>Positioning</h3>
+            <p><strong>ClearEdge Glass Co.</strong> is a precise, dependable glass installation partner for homeowners, contractors, storefronts, and property managers who need clean results and clear communication.</p>
+          </article>
+          <article class="brand-card">
+            <h3>Voice & Messaging</h3>
+            <p>Use direct, calm, confidence-building language. Emphasize safety, clarity, craftsmanship, accurate measurement, responsive service, and clean installation.</p>
+          </article>
+          <article class="brand-card">
+            <h3>Visual Style</h3>
+            <p>Modern architectural, bright, clean, premium but approachable. Use glass-like gradients, subtle borders, crisp shadows, and uncluttered layouts.</p>
+          </article>
+          <article class="brand-card">
+            <h3>Color System</h3>
+            <p>Deep navy builds trust, aqua communicates clarity and glass, ice backgrounds keep the page bright, and amber is reserved for emergency messaging.</p>
+            <div class="color-swatches" aria-label="Brand color swatches">
+              <div class="swatch" style="background:#0B1F33;">#0B1F33</div>
+              <div class="swatch" style="background:#21B6C7;">#21B6C7</div>
+              <div class="swatch light" style="background:#DDF7FF;">#DDF7FF</div>
+              <div class="swatch light" style="background:#F8FCFD;">#F8FCFD</div>
+              <div class="swatch" style="background:#17212B;">#17212B</div>
+              <div class="swatch" style="background:#F5A524;">#F5A524</div>
+            </div>
+          </article>
+          <article class="brand-card">
+            <h3>Logo Guidance</h3>
+            <p>Use a clean wordmark with a layered glass-pane symbol. Keep generous spacing. Avoid heavy bevel effects, cluttered reflections, or overly industrial textures.</p>
+          </article>
+          <article class="brand-card">
+            <h3>CTA System</h3>
+            <p>Primary CTA: “Get a Free Estimate.” Emergency CTA: “Call Now.” Repeat CTAs after core sections so mobile and ad visitors never have to hunt for the next step.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="#top" style="color:white; margin-bottom: 14px; display:flex;">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>ClearEdge Glass Co.</span>
+        </a>
+        <p>Residential and commercial glass installation, repair, and replacement with clear communication and clean workmanship.</p>
+      </div>
+      <div>
+        <h3>Services</h3>
+        <ul>
+          <li>Window Glass</li>
+          <li>Storefront Glass</li>
+          <li>Shower Enclosures</li>
+          <li>Mirrors</li>
+          <li>Emergency Repair</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="tel:+15551234567">(555) 123-4567</a></li>
+          <li><a href="mailto:hello@clearedgeglass.com">hello@clearedgeglass.com</a></li>
+          <li>Mon–Sat: 8 AM–6 PM</li>
+          <li>Emergency service available</li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <a class="mobile-call" href="tel:+15551234567">Call Now: (555) 123-4567</a>
+</body>
+</html>
